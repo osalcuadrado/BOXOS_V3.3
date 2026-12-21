@@ -1,0 +1,56 @@
+.end{gap:14px}.locale label,.quiet-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.locale select{height:34px;width:62px;font-size:.83rem;padding-left:9px;padding-right:22px;background-position:right 6px center}.top{gap:clamp(10px,2vw,32px)}
+footer .footer-actions,.community-tools,.color-options,.upgrade-heading,.ticket-status{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.community-tools{margin:12px 0 20px;justify-content:space-between}.community-tools strong{color:var(--fg)}.community-tools button{text-decoration:underline;text-underline-offset:4px}.locale select:focus-visible,.btn:focus-visible,.color-options input:focus-visible+span{outline:2px solid var(--fg);outline-offset:3px}
+html:not([data-team-color=red]) .btn.primary{background:var(--red);color:#101117;border-color:var(--red)}
+html:not([data-team-color=red]) .avatar{border-color:var(--red);color:var(--red);background:#20232b}
+html:not([data-team-color=red]) .hero:after{content:'';position:absolute;inset:0;pointer-events:none;background:var(--red);mix-blend-mode:hue;z-index:-1;opacity:.85}
+.profile-card,.upgrade-panel,.feedback-form,.setup-form{display:grid;gap:16px}.profile-card fieldset{border:0;padding:0;margin:0}.profile-card legend{font-size:.9rem;color:var(--dim);margin-bottom:7px}.color-options label{display:flex;align-items:center;gap:6px;cursor:pointer}.color-options input{position:absolute;opacity:0;width:1px;height:1px}.color-options span{display:grid;place-items:center;width:32px;height:32px;background:var(--swatch);border:2px solid transparent;border-radius:100%}.color-options input:checked+span{outline:2px solid white;outline-offset:2px}.color-options input:checked+span:after{content:'✓';font-weight:800;color:#18191d}.profile-separator{border:0;border-top:1px solid var(--edge);margin:20px 0 16px}
+.upgrade-heading{justify-content:space-between}.upgrade-heading strong{font:700 1.14rem DM,sans-serif}.upgrade-actions{display:flex;flex-wrap:wrap;gap:9px;margin:10px 0 18px}.cost-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(136px,1fr));gap:8px}
+.cost-grid>div{background:#21232b;border:1px solid var(--edge);border-radius:9px;padding:12px;display:grid;gap:4px}.cost-grid b{font-size:1.15rem}.good{color:#7de3b5}.negative{color:#ff9198}.upgrade-table{border:1px solid var(--edge);border-radius:10px;overflow:hidden}.upgrade-table table{font-size:.92rem}.upgrade-table th,.upgrade-table td{padding:8px 10px}.upgrade-table td:first-child,.upgrade-table th:first-child{text-align:left}.upgrade-table th{color:#b3b7c3}.feedback-form textarea{width:100%;font:inherit;line-height:1.4;border-radius:9px;background:var(--panel);border:1px solid var(--edge);color:var(--fg);padding:10px;min-height:94px;resize:vertical}.feedback-form input[type=file]{height:auto;padding:9px 12px}.form-issue{color:#ffb1b6;min-height:1em}
+.circuit-map{margin:17px 0 12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,34%);align-items:center;gap:18px;border:1px solid #343943;border-radius:13px;padding:14px 18px;background:#10141b}.circuit-map svg{width:100%;height:clamp(130px,18vw,205px)}.circuit-map figcaption{display:grid;gap:7px}.circuit-map figcaption b{font-size:1.1rem}.circuit-map figcaption small{font-size:.81rem}.circuit-map a{color:#bfc9dd}.track-path{stroke:var(--red);stroke-width:3.6;fill:none;stroke-linecap:round;stroke-linejoin:round}.track-bed{stroke:#343b49;stroke-width:8;fill:none;stroke-linejoin:round}
+.race-setups{margin:15px 0}.saved-setup{padding:12px 0;border-bottom:1px solid var(--edge)}.saved-setup p{font-size:.89rem;margin:5px 0}.saved-setup .plain{display:inline-flex;margin-right:14px}.feedback-scope{color:var(--dim);font-size:.89rem}.portable-note{font-size:.88rem}.context-button{color:#b7c6d6}
+@media(max-width:760px){.top{column-gap:5px}.end{gap:8px}.locale select{width:55px}.community-tools{align-items:flex-start}.circuit-map{padding:12px;gap:8px}.circuit-map figcaption{font-size:.9rem}.upgrade-table td,.upgrade-table th{padding:7px 5px}footer .footer-actions{gap:9px}html[lang^=en] .lvl:before{content:'Level'}html[lang^=en] .q:before{content:'Cards'}html[lang^=en] tr:has(.booststats) .q:before{content:'Quantity'}}
+.rotation-priorities {margin-bottom: 1rem}
+.rotation-priorities ol {list-style: none; margin: .75rem 0 0; padding: 0}
+.rotation-priorities li {display: grid; grid-template-columns: 3.4rem minmax(10rem, 1fr) minmax(12rem, 1.6fr); align-items: center; gap: .75rem; padding: .7rem 0; border-top: 1px solid var(--edge)}
+.rotation-priorities .frequency {font: 700 1.1rem Mono, monospace; color: var(--fg)}
+.rotation-priorities li div {display: grid; gap: .15rem}
+.rotation-priorities li small, .rotation-priorities li > span {color: var(--dim); font-size: .9rem}
+.rotation-info {margin: .85rem 0; color: var(--dim)}
+.rotation-info summary {cursor: pointer}
+.duel-stats {margin: 1rem 0}
+.car-priority {min-width: 0; margin: 1.1rem 0 0; padding: 0; border: 0}
+.car-priority legend {padding: 0; font-weight: 700}
+.car-priority .car-modes {display: inline-flex; margin: .6rem 0 .85rem; padding: 3px; gap: 3px; background: #101117; border: 1px solid var(--edge); border-radius: 11px}
+.car-modes button {min-height: 36px; padding: .35rem .85rem; border: 1px solid transparent; border-radius: 7px; background: transparent}
+.car-modes button[aria-pressed=true] {background: #2a2d36; color: var(--fg); border-color: #5b606d}
+.car-ranks {display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .8rem}
+.car-rank-field {display: grid; align-content: end; gap: .35rem; font-size: .94rem}
+.car-rank-field select {height: 44px; font: 1rem Mono, monospace}
+.car-rank-field select:focus-visible {outline: 2px solid var(--red); outline-offset: 2px}
+#prioridades {scroll-margin-top: 1rem}
+.car-total-source {margin: .8rem 0 0; font-size: .93rem; color: var(--fg)}
+.numbers.car-totals {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem 1rem}
+.car-reference {margin: .75rem 0 1rem; border-block: 1px solid var(--edge); padding: .65rem 0; font-size: .94rem}
+.car-reference summary {cursor: pointer; font-weight: 700; color: var(--fg)}
+.car-reference p {line-height: 1.45; color: var(--dim)}
+.car-reference table {display: table; width: 100%; min-width: 0; table-layout: fixed; border-collapse: collapse; background: transparent}
+.car-reference thead {display: table-header-group; position: static}
+.car-reference tbody {display: table-row-group}
+.car-reference tr {display: table-row; background: transparent; border: 0}
+.car-reference th, .car-reference td {display: table-cell; text-align: right; padding: .5rem .3rem !important; height: auto; border-bottom: 1px solid var(--edge); white-space: normal; font-size: .9rem}
+.car-reference th {font-family: DM, sans-serif; text-transform: none; letter-spacing: normal}
+.car-reference th:first-child {width: 32%; text-align: left}
+@media (max-width: 600px) {
+  .car-ranks {grid-template-columns: repeat(2,minmax(0,1fr))}
+  .rotation-priorities li {grid-template-columns: 2.8rem 1fr; gap: .3rem .75rem}
+  .rotation-priorities li > span {grid-column: 2}
+}
+
+.car-reference .gain { color: #32d9a5; font-weight: 700; }
+.car-reference .loss { color: #ff707a; font-weight: 700; }
+.car-reference th:first-child { width: 27%; }
+.rotation-car-order { display:flex; flex-wrap:wrap; gap:.45rem; margin:.6rem 0; }
+.rotation-car-order span { border:1px solid var(--edge); border-radius:.35rem; padding:.3rem .5rem; font-size:.8rem; color:var(--dim); }
+.rotation-car-order b { color:var(--fg); }
+@media(max-width:480px){.car-reference th,.car-reference td{font-size:.72rem;padding:.4rem .12rem!important;overflow-wrap:anywhere}}
