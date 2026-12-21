@@ -1,0 +1,18 @@
+{
+  "name": "pit-box-os",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server/portable.mjs",
+    "feedback": "node server/portable.mjs --feedback",
+    "build": "npm test && npm run build:engine",
+    "build:engine": "node scripts/build-engine.mjs",
+    "test": "node --test tests/balance.test.mjs tests/server.test.mjs",
+    "test:wasm": "node --test tests/wasm.test.mjs",
+    "package": "node scripts/package.mjs"
+  },
+  "version": "3.0.0"
+}

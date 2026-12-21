@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: pit-box-os
+    runtime: node
+    plan: starter            # el disco persistente requiere un plan de pago
+    buildCommand: bash scripts/render-build.sh
+    startCommand: node server/portable.mjs
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 24
+      - key: PIT_DATA_DIR
+        value: /data
+      - key: HOST
+        value: 0.0.0.0
+      - key: PIT_PUBLIC_ORIGIN
+        sync: false          # ej. https://pit-box-os.onrender.com o tu dominio
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: ADMIN_EMAILS
+        sync: false          # tu correo de Google; varios separados por coma
+    disk:
+      name: pit-data
+      mountPath: /data
+      sizeGB: 1
